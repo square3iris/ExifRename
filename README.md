@@ -78,6 +78,20 @@ python entry_gui.py
 
 **配布アプリ（Windows）**: [Releases](https://github.com/square3iris/ExifRename/releases) から配布 ZIP を展開し、`ExifRename.exe` をダブルクリックします（Python 不要）。macOS 版は GitHub Actions でビルドします。
 
+### 起動できないとき
+
+**Windows: 「スマート アプリ コントロールが安全でない可能性のあるアプリをブロックしました」と表示される**
+
+配布アプリ（exe）は**コード署名していない**ため、Windows 11 の **スマート アプリ コントロール（Smart App Control）** が有効だとブロックされることがあります。次のいずれかで回避できます。
+
+* **スマート アプリ コントロールをオフにする**: 「設定 → プライバシーとセキュリティ → Windows セキュリティ → アプリとブラウザーのコントロール → スマート アプリ コントロール → オフ」。2026 年 4 月の更新（KB5083769）以降は再びオンに戻せます。
+* **ソースから実行する**（Python 3.11 以上が必要）: 上記「ソースから実行する場合」の手順で起動します。
+
+補足:
+
+* プロパティの「ブロックの解除」や `Unblock-File` では解決しません（SAC は署名の有無で判定するため）。
+* 本アプリは onedir 形式のため、`ExifRename.exe` 単体を別の場所へ移動しても動作しません。展開したフォルダごと（同じフォルダにある `_internal` を含めて）使用してください。
+
 ### 命名パターン
 
 | # | パターン（strftime）        | 例                      |
@@ -210,6 +224,20 @@ python entry_gui.py
 Or double-click `source/bin/start_gui.cmd` (Windows) / `source/bin/start_gui.command` (macOS).
 
 **Packaged app (Windows)**: download the ZIP from [Releases](https://github.com/square3iris/ExifRename/releases), extract it and double-click `ExifRename.exe` (no Python required). The macOS build is produced by GitHub Actions.
+
+### If the app will not start
+
+**Windows: "Smart App Control blocked an app that might be unsafe"**
+
+The packaged app (exe) is **not code-signed**, so Windows 11 **Smart App Control** may block it. You can work around this in either way:
+
+* **Turn Smart App Control off**: "Settings → Privacy & security → Windows Security → App & browser control → Smart App Control → Off". Since the April 2026 update (KB5083769) it can be turned back on.
+* **Run from source** (requires Python 3.11+): follow the "Running from source" steps above.
+
+Notes:
+
+* Right-click → "Unblock" or `Unblock-File` does **not** help (SAC decides based on the signature).
+* This app uses the onedir format, so moving `ExifRename.exe` by itself will not work. Keep the whole extracted folder together (including the `_internal` folder next to it).
 
 ### Naming patterns
 

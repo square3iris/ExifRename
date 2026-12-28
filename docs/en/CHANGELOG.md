@@ -10,3 +10,4 @@
 - Preview, recursive processing, `-1` numbering on collisions, and undo of renames.
 - exiftool is not bundled (install guidance is shown when it is missing).
 - Languages (Japanese / English) plus external JSON language packs.
+- Docs: README note on Windows 11 Smart App Control blocking the app (turn it off / run from source).
