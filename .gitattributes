@@ -1,0 +1,13 @@
+# 改行コードの固定（クロスプラットフォーム）
+* text=auto eol=lf
+
+# Windows 用バッチは CRLF を維持
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# バイナリ扱い
+*.png binary
+*.jpg binary
+*.ico binary
+*.icns binary
+*.zip binary

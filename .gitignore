@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ビルド成果物
+build/
+dist/
+archive/
+*.spec.bak
+
+# 実行時データ（個人情報を含むため Git 管理外）
+config/
+logs/
+operations/
+
+# OS
+.DS_Store
+Thumbs.db
